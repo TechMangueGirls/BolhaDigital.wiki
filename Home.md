@@ -28,10 +28,10 @@ bolha-digital/
 
 ## 📂 Acesse as Documentações Técnicas
 
-- 🔧 [Documentação do Backend]()
+- 🔧 [Documentação do Backend](https://github.com/TechMangueGirls/BolhaDigital/wiki/Backend)
   - API REST, autenticação com JWT, banco MongoDB, rotas protegidas, recompensas, avatares e mais.
 
-- 🎨 [Documentação do Frontend]()
+- 🎨 [Documentação do Frontend](https://github.com/TechMangueGirls/BolhaDigital/wiki/Frontend)
   - Componentes em React, telas de cadastro/login/home, integração com API, estado global, responsividade.
 
 ---

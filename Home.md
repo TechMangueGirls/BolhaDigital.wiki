@@ -6,7 +6,7 @@ Bem-vindo(a) à documentação oficial do **Bolha Digital** — uma rede social 
 
 ## 📌 Visão Geral do Projeto
 
-O Bolha Digital é uma rede social que incentiva boas ações, respeito, empatia e colaboração online. A plataforma é dividida em três camadas principais:
+O Bolha Digital é uma rede social que incentiva boas ações, respeito, empatia e colaboração online. A plataforma é dividida em duas camadas principais:
 
 - **Frontend (`/front`)**: Interface interativa em React.
 - **Backend (`/back`)**: API REST em Node.js + Express com MongoDB.
